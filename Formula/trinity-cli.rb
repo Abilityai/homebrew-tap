@@ -3,8 +3,8 @@ class TrinityCli < Formula
 
   desc "CLI for the Trinity Autonomous Agent Orchestration Platform"
   homepage "https://github.com/abilityai/trinity"
-  url "https://files.pythonhosted.org/packages/source/t/trinity-cli/trinity_cli-0.2.10.tar.gz"
-  sha256 "915748f0a813f0f587eb47ce1e57a8be3624032bdd49220269e7b9a60783b114"
+  url "https://files.pythonhosted.org/packages/source/t/trinity-cli/trinity_cli-0.2.11.tar.gz"
+  sha256 "d726171a4fe709f4b4f25276a0c349a6e84a9a739092884496805e1c241d4ea3"
   license "MIT"
 
   depends_on "python@3.12"
